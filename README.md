@@ -45,6 +45,7 @@ Esta aplicación web fue desarrollada para gestionar citas en una peluquería, c
   - Próximas citas ordenadas por fecha
 
 ## Tecnologías utilizadas
+
 ![Java](https://img.shields.io/badge/Java-21-007396?logo=java&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0.6-6DB33F?logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-Active-6DB33F?logo=springsecurity&logoColor=white)
@@ -55,3 +56,31 @@ Esta aplicación web fue desarrollada para gestionar citas en una peluquería, c
 ![JPA](https://img.shields.io/badge/JPA-Hibernate-59666C?logo=hibernate&logoColor=white)
 ![Validation](https://img.shields.io/badge/Bean%20Validation-Jakarta-007396)
 ![Lombok](https://img.shields.io/badge/Lombok-Enabled-BC2C1A?logo=lombok&logoColor=white)
+
+**Composición del lenguaje del proyecto:**
+- HTML: 50.6%
+- Java: 48%
+- CSS: 1.4%
+
+## Seguridad
+
+La aplicación implementa **Spring Security** con:
+- Autenticación basada en roles (Usuario/Administrador)
+- Encriptación de contraseñas
+- Validación de entrada con Bean Validation
+- Control de acceso a endpoints
+
+## Base de datos
+
+El proyecto utiliza **H2 Database** para desarrollo y testing, con:
+- Tablas para Usuarios, Citas, Servicios, Cupones
+- Relaciones OneToMany/ManyToOne según modelo de negocio
+- Inicialización automática con datos de prueba
+
+## Autor
+
+Desarrollado por **Francisco Borrero**
+
+---
+
+**Última actualización:** Junio 2026
